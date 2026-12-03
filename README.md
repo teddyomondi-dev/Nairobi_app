@@ -6,8 +6,6 @@ Nairobi Connect is an independent, frontend-only concept for a Nairobi civic por
 
 ![Nairobi Connect landing page](./landing-page.jpg)
 
-The screenshot is available in the local checkout. This repository tracks only the README.
-
 ## Run locally
 
 Requires Node.js 20.9 or later.
